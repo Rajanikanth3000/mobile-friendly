@@ -1,0 +1,6 @@
+{
+  "name": "Responsive Single Page Site",
+  "description": "A high-performance responsive single-page application with a modern layout, dark mode, and smooth scrolling navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
